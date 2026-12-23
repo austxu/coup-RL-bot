@@ -961,12 +961,13 @@ button.card.is-selectable {
   box-shadow: 0 0 0 5px rgba(126, 231, 135, 0.05), 0 40px 100px -30px rgba(126, 231, 135, 0.3);
 }
 .gameover-h {
+  font-family: var(--serif);
   display: flex;
   align-items: center;
   gap: 10px;
   font-size: 26px;
   font-weight: 600;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.01em;
 }
 .is-win .gameover-h .icon {
   color: var(--lime);
