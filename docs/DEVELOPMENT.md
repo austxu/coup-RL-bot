@@ -132,7 +132,7 @@ npm run build       # static site in web/dist
 **Cloudflare Pages:** root directory `web`, build command `npm run build`, output
 directory `dist`. `web/public/_headers` gives `/assets/*` (fingerprinted JS, CSS, fonts,
 art and the model binary) a one-year immutable cache and keeps `index.html` revalidated.
-Fonts (Inter, Roboto Mono) are self-hosted via `@fontsource`.
+Inter is self-hosted via `@fontsource`; headings use the Iowan Old Style / Georgia system serif.
 
 Transfer sizes: JS 38 KB gz, CSS 13 KB gz, Gen 7 model 1.27 MB (fetched by the worker at
 start-up; Gen 5's 1.23 MB only when picked), card art ~25 KB per card, bear atlas 0.5 MB
